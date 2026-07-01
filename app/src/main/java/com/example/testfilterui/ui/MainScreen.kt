@@ -90,8 +90,7 @@ fun MainScreen(
                 bands = state.bands,
                 frequencies = PresetRepository.DEFAULT_FREQUENCIES,
                 onBandChanged = onBandChanged,
-                enabled = state.isEnabled,
-                modifier = Modifier.weight(1f)
+                enabled = state.isEnabled
             )
 
             state.errorMessage?.let { error ->

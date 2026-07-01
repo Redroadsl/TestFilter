@@ -1,7 +1,8 @@
-# TestFilterUI — Android 全局音频滤镜（无 Root）
+# TestFilter — Android 全局音频滤镜
 
 > 无需 Root 即可为 Android 系统声音添加实时全局 EQ 效果的开源项目。<br>
 > 灵感来源于 HubeRSoundX (HXAudio)，核心原理一致但完全独立实现并开源。
+> 由于项目是vibe的，急需人才开发实用的UI……
 
 ## 原理
 
@@ -12,13 +13,13 @@ Android 从 API 28 (Android 9) 起提供了 [`DynamicsProcessing`](https://devel
 ```
   输入
     |
-  PreEQ  (前级均衡器 — 本项目的核心)
+  PreEQ  (前级均衡器 — 目前进度)
     |
-  MBC    (多频段压缩器 — 轻量版未启用)
+  MBC    (多频段压缩器 — 未使用)
     |
-  PostEQ (后级均衡器 — 轻量版未启用)
+  PostEQ (后级均衡器 — 未使用)
     |
-  Limiter(限幅器 — 轻量版未启用)
+  Limiter(限幅器 — 未使用)
     |
   输出
 ```
@@ -85,7 +86,7 @@ DynamicsProcessing(0, 0, config)
 ### 文件结构
 
 ```
-com/example/testfilterui/
+com/example/TestFilter/
 ├── MainActivity.kt              # Activity，绑定 Service，管理交互
 ├── audio/
 │   ├── AudioEngine.kt           # DynamicsProcessing 封装，EQ 控制
@@ -125,9 +126,11 @@ com/example/testfilterui/
 
 ### 编译
 
+此处省略环境安装步骤……
+
 ```bash
-git clone https://github.com/Redroadsl/TestFilterUI.git
-cd TestFilterUI
+git clone https://github.com/Redroadsl/TestFilter.git
+cd TestFilter
 ./gradlew assembleDebug
 ```
 

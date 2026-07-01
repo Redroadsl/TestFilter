@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TestFilterUI</string>
+    <string name="service_enabled">音频滤镜已启用</string>
+    <string name="service_disabled">音频滤镜待激活</string>
+    <string name="service_active_desc">正在处理全局音频</string>
+    <string name="service_inactive_desc">打开 App 以启用</string>
+    <string name="channel_name">音频滤镜</string>
+    <string name="channel_desc">音频滤镜服务状态</string>
+    <string name="preset_flat">Flat (关闭)</string>
+    <string name="preset_bass">突出低音</string>
+    <string name="preset_treble">突出高音</string>
+</resources>
